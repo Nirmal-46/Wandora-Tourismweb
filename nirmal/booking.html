@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Dream Vacation — Wanderlust Travel</title>
+  <meta name="description" content="Reserve your customized tour package with Wanderlust. Instant booking confirmation, flexible dates, transparent pricing, and 24/7 travel support.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust Logo" class="brand-logo">
+        <span>Wanderlust</span>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-primary"></i>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="discover.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="beach.html">Beach Holidays</a></li>
+          <li class="nav-item"><a class="nav-link" href="mountain.html">Mountain Treks</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="nav-btn-book active" href="booking.html"><i class="bi bi-calendar-check"></i> Book Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="city-hero" style="background-image: url('https://wallpapers.com/images/hd/travel-laptop-w865ms60aiq1jgng.jpg'); min-height: 45vh;">
+    <div class="city-hero-overlay"></div>
+    <div class="container city-hero-content text-center">
+      <span class="hero-badge"><i class="bi bi-ticket-perforated"></i> Reserve Your Spot</span>
+      <h1 class="hero-title">Book Your Tour Package</h1>
+      <p class="hero-subtitle">Fill in your travel details below. We'll secure your reservations and send an instant confirmation.</p>
+    </div>
+  </header>
+
+  <!-- ================= BOOKING FORM SECTION ================= -->
+  <main class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Form Left Column -->
+        <div class="col-lg-7">
+          <div class="form-card">
+            <h3 class="fw-bold mb-4 text-dark"><i class="bi bi-person-badge text-primary me-2"></i> Traveler Information</h3>
+            
+            <form id="bookingForm" novalidate>
+              <div class="row g-3">
+                <!-- Full Name -->
+                <div class="col-md-6">
+                  <label for="bookingName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="bookingName" placeholder="e.g. John Doe" required>
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-6">
+                  <label for="bookingEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="bookingEmail" placeholder="e.g. john@example.com" required>
+                  <div class="invalid-feedback">Please provide a valid email address.</div>
+                </div>
+
+                <!-- Phone -->
+                <div class="col-md-6">
+                  <label for="bookingPhone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                  <input type="tel" class="form-control" id="bookingPhone" placeholder="+1 (555) 000-0000" required>
+                  <div class="invalid-feedback">Please enter a contact phone number.</div>
+                </div>
+
+                <!-- Destination -->
+                <div class="col-md-6">
+                  <label for="bookingDestination" class="form-label">Select Destination <span class="text-danger">*</span></label>
+                  <select class="form-select" id="bookingDestination" required>
+                    <option value="" disabled>-- Choose a Destination --</option>
+                    <option value="Paris, France" selected>Paris, France ($899 / person)</option>
+                    <option value="Maldives">Maldives Islands ($1,299 / person)</option>
+                    <option value="Tokyo, Japan">Tokyo, Japan ($1,099 / person)</option>
+                    <option value="Santorini, Greece">Santorini, Greece ($950 / person)</option>
+                    <option value="Bali, Indonesia">Bali, Indonesia ($750 / person)</option>
+                    <option value="New York, USA">New York, USA ($850 / person)</option>
+                    <option value="Swiss Alps">Swiss Alps & Matterhorn ($1,150 / person)</option>
+                    <option value="Phuket, Thailand">Phuket, Thailand ($680 / person)</option>
+                    <option value="Mount Everest">Mount Everest Base Camp ($1,800 / person)</option>
+                    <option value="Maui, Hawaii">Maui, Hawaii ($1,200 / person)</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a destination.</div>
+                </div>
+
+                <!-- Number of Travelers -->
+                <div class="col-md-6">
+                  <label for="bookingTravelers" class="form-label">Number of Guests <span class="text-danger">*</span></label>
+                  <select class="form-select" id="bookingTravelers" required>
+                    <option value="1" selected>1 Traveler (Solo)</option>
+                    <option value="2">2 Travelers (Couple / Pair)</option>
+                    <option value="3">3 Travelers (Small Group)</option>
+                    <option value="4">4 Travelers (Family)</option>
+                    <option value="5">5+ Travelers (Group Tour)</option>
+                  </select>
+                </div>
+
+                <!-- Travel Date -->
+                <div class="col-md-6">
+                  <label for="bookingDate" class="form-label">Preferred Departure Date <span class="text-danger">*</span></label>
+                  <input type="date" class="form-control" id="bookingDate" required>
+                  <div class="invalid-feedback">Please select a travel date.</div>
+                </div>
+
+                <!-- Package Tier -->
+                <div class="col-12">
+                  <label for="bookingPackage" class="form-label">Tour Package Tier <span class="text-danger">*</span></label>
+                  <select class="form-select" id="bookingPackage" required>
+                    <option value="Standard" selected>Standard (3★ Hotels, Guided City Tours, Breakfast)</option>
+                    <option value="Premium">Premium (4★ Boutique Hotels, Private Transfers, Full Board +35%)</option>
+                    <option value="Luxury VIP">Luxury VIP (5★ Resorts, Helicopter/VIP Lounge, Private Concierge +80%)</option>
+                  </select>
+                </div>
+
+                <!-- Special Requests -->
+                <div class="col-12">
+                  <label for="bookingRequests" class="form-label">Special Requests / Dietary Preferences</label>
+                  <textarea class="form-control" id="bookingRequests" rows="3" placeholder="Tell us about dietary requirements, room preferences, honeymoon setups, or flight arrival details..."></textarea>
+                </div>
+
+                <!-- Terms checkbox -->
+                <div class="col-12 mt-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                    <label class="form-check-label small text-muted" for="termsCheck">
+                      I agree to the <a href="#" class="text-primary text-decoration-underline">Terms of Service</a>, free cancellation up to 48 hours prior, and privacy policy.
+                    </label>
+                    <div class="invalid-feedback">You must agree before submitting.</div>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn-primary-custom w-100 py-3 fs-5">
+                    <i class="bi bi-shield-check"></i> Complete Reservation (Free Demonstration)
+                  </button>
+                  <p class="text-center text-muted small mt-2"><i class="bi bi-lock-fill text-success"></i> 256-Bit SSL Encrypted & No Instant Upfront Card Required</p>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Summary & Perks Right Column -->
+        <div class="col-lg-5">
+          <div class="booking-summary-card">
+            <h4><i class="bi bi-receipt-cutoff me-2"></i> Trip Estimate Summary</h4>
+            
+            <div class="summary-row">
+              <span>Destination:</span>
+              <strong id="summaryDestination">Paris, France</strong>
+            </div>
+            
+            <div class="summary-row">
+              <span>Travelers:</span>
+              <strong id="summaryTravelers">1 Guest</strong>
+            </div>
+
+            <div class="summary-row">
+              <span>Package Tier:</span>
+              <strong id="summaryPackage">Standard</strong>
+            </div>
+
+            <div class="summary-row">
+              <span>Free Cancellation:</span>
+              <span class="badge bg-success">Eligible</span>
+            </div>
+
+            <div class="summary-row">
+              <span>Local Guide & Passes:</span>
+              <span>Included</span>
+            </div>
+
+            <div class="summary-total">
+              <span>Estimated Total:</span>
+              <span id="summaryPrice" class="text-warning">$899</span>
+            </div>
+
+            <hr class="my-4 border-white opacity-25">
+
+            <h5 class="fw-bold mb-3"><i class="bi bi-patch-check-fill text-info me-2"></i> What's Included:</h5>
+            <ul class="list-unstyled text-white-50 small mb-0 d-flex flex-column gap-2">
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i> Handpicked certified hotel accommodations</li>
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i> Skip-the-line attraction tickets</li>
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i> Air-conditioned ground transport</li>
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i> 24/7 dedicated local emergency support</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= DEDICATED CUSTOMIZATION & SUPPORT SECTION ================= -->
+  <section class="section-padding bg-light py-5">
+    <div class="container">
+      <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="section-tag mb-2"><i class="bi bi-headset"></i> Dedicated Concierge</span>
+            <h3 class="fw-bold text-dark mb-2">Need Help Customizing Your Tour?</h3>
+            <p class="text-muted mb-0">
+              Looking for special group rates, multi-city combinations, private helicopter tours, or custom honeymoon setups? Our destination specialists are ready to help.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-lg-end">
+              <a href="tel:+18005550199" class="btn btn-outline-primary rounded-pill px-4 py-3 text-center fw-semibold">
+                <i class="bi bi-telephone-fill me-2"></i> Call Specialist
+              </a>
+              <button type="button" id="viewBookingsBtn" class="btn btn-primary-custom rounded-pill px-4 py-3 text-center" data-bs-toggle="modal" data-bs-target="#myBookingsModal">
+                <i class="bi bi-journal-check me-2"></i> My Bookings
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MY BOOKINGS MODAL (LOCALSTORAGE BACKEND) ================= -->
+  <div class="modal fade" id="myBookingsModal" tabindex="-1" aria-labelledby="myBookingsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h4 class="modal-title fw-bold text-dark" id="myBookingsModalLabel"><i class="bi bi-journal-bookmark-fill text-primary me-2"></i> My Active Bookings</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-muted small mb-3">Saved locally in your browser storage backend:</p>
+          <div id="bookingsListContainer" class="d-flex flex-column gap-3">
+            <!-- Dynamically populated via main.js -->
+          </div>
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <button type="button" class="btn btn-secondary-custom" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CONFIRMATION MODAL ================= -->
+  <div class="modal fade" id="bookingSuccessModal" tabindex="-1" aria-labelledby="bookingSuccessLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-body p-4 text-center">
+          <div class="w-16 h-16 bg-success bg-opacity-10 text-success rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px; font-size: 2.2rem;">
+            <i class="bi bi-check-circle-fill"></i>
+          </div>
+          <h3 class="modal-title fw-bold text-dark mb-1" id="bookingSuccessLabel">Booking Confirmed!</h3>
+          <p class="text-primary fw-bold small mb-3">Booking Ref: <span id="modalBookingId">WL-2026-8891</span></p>
+          <p class="text-muted">Thank you, <strong id="modalConfirmName" class="text-dark">Traveler</strong>. Your reservation request has been processed successfully.</p>
+          
+          <div class="bg-light p-3 rounded-3 text-start small mb-4">
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Destination:</span>
+              <strong id="modalConfirmDest">Paris, France</strong>
+            </div>
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Departure Date:</span>
+              <strong id="modalConfirmDate">Upcoming</strong>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="text-muted">Total Price:</span>
+              <strong id="modalConfirmTotal" class="text-primary">$899</strong>
+            </div>
+          </div>
+
+          <p class="small text-muted mb-4">We've saved your trip in your browser backend and sent your receipt to your email address.</p>
+          <button type="button" class="btn btn-primary-custom w-100" data-bs-dismiss="modal">
+            Awesome, Return to Browsing
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand" href="index.html">
+            <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust" class="brand-logo">
+            <span>Wanderlust</span>
+          </a>
+          <p class="footer-desc">Your premier global travel platform offering personalized tours, adventurous expeditions, luxury island escapes, and unmatched hospitality.</p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/_captain_culprit_18?igsh=MW9lMDI4Y3VrNnJkcQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-icon-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="discover.html"><i class="bi bi-chevron-right"></i> Destinations</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right"></i> Gallery</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-title">Top Tours</h4>
+          <ul class="footer-links">
+            <li><a href="paris.html"><i class="bi bi-chevron-right"></i> Paris Highlights</a></li>
+            <li><a href="maldives.html"><i class="bi bi-chevron-right"></i> Maldives Escape</a></li>
+            <li><a href="tokyo.html"><i class="bi bi-chevron-right"></i> Tokyo Culture</a></li>
+            <li><a href="beach.html"><i class="bi bi-chevron-right"></i> Beach Holidays</a></li>
+            <li><a href="mountain.html"><i class="bi bi-chevron-right"></i> Mountain Treks</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <h4 class="footer-title">Get in Touch</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+18005550199"><i class="bi bi-telephone text-info"></i> +1 (800) 555-0199</a></li>
+            <li><a href="mailto:captainculprit2007@gmail.com"><i class="bi bi-envelope text-info"></i> captainculprit2007@gmail.com</a></li>
+            <li><span class="text-white-50"><i class="bi bi-geo-alt text-info"></i> 742 Evergreen Blvd, Suite 400, New York, NY</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Wanderlust Tourism & Travel Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

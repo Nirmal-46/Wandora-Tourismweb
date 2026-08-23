@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Photo Gallery — Wanderlust</title>
+  <meta name="description" content="Immerse yourself in our global travel photography gallery. Explore stunning high-definition captures of tropical beaches, snowy peaks, and bustling world cities.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust Logo" class="brand-logo">
+        <span>Wanderlust</span>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-primary"></i>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="discover.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="beach.html">Beach Holidays</a></li>
+          <li class="nav-item"><a class="nav-link" href="mountain.html">Mountain Treks</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="nav-btn-book" href="booking.html"><i class="bi bi-calendar-check"></i> Book Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="city-hero" style="background-image: url('https://wallpaperaccess.com/full/1431622.jpg'); min-height: 48vh;">
+    <div class="city-hero-overlay"></div>
+    <div class="container city-hero-content text-center">
+      <span class="hero-badge"><i class="bi bi-camera"></i> Visual Wonders</span>
+      <h1 class="hero-title">World Travel Gallery</h1>
+      <p class="hero-subtitle">Breathtaking moments captured across all continents. Click any image to view in full resolution.</p>
+    </div>
+  </header>
+
+  <!-- ================= GALLERY SECTION ================= -->
+  <main class="section-padding">
+    <div class="container">
+      
+      <!-- Filter Tabs -->
+      <div class="gallery-filter-nav">
+        <button type="button" class="gallery-filter-btn active" data-filter="all">All Photos</button>
+        <button type="button" class="gallery-filter-btn" data-filter="beach">Tropical Beaches</button>
+        <button type="button" class="gallery-filter-btn" data-filter="mountain">Mountain Peaks</button>
+        <button type="button" class="gallery-filter-btn" data-filter="city">Iconic Cities</button>
+        <button type="button" class="gallery-filter-btn" data-filter="nature">Nature & Camping</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="row g-4" id="galleryContainer">
+        
+        <!-- 1. Paris Eiffel -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="city">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=800&auto=format&fit=crop" alt="Paris Eiffel Tower">
+            <div class="gallery-overlay">
+              <h5>Eiffel Tower Sunset</h5>
+              <p>Paris, France &bull; City of Light</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Maldives Overwater -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800&auto=format&fit=crop" alt="Maldives Lagoon">
+            <div class="gallery-overlay">
+              <h5>Turquoise Lagoon Overwater Villas</h5>
+              <p>Maldives &bull; Indian Ocean</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Tokyo Tower Night -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="city">
+            <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=800&auto=format&fit=crop" alt="Tokyo Tower">
+            <div class="gallery-overlay">
+              <h5>Tokyo Skyline & Tower</h5>
+              <p>Tokyo, Japan &bull; Night Metropolis</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Mount Everest Peak -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="mountain">
+            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=800&auto=format&fit=crop" alt="Mount Everest">
+            <div class="gallery-overlay">
+              <h5>Mount Everest Summit Ridge</h5>
+              <p>Nepal, Himalayas &bull; 8,848m</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Bali Rice Terrace & Coast -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop" alt="Bali Coast">
+            <div class="gallery-overlay">
+              <h5>Golden Beach Coast</h5>
+              <p>Bali, Indonesia &bull; Island of the Gods</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Matterhorn Swiss -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="mountain">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=800&auto=format&fit=crop" alt="The Matterhorn">
+            <div class="gallery-overlay">
+              <h5>The Matterhorn Pyramid</h5>
+              <p>Zermatt, Switzerland &bull; Alps</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Santorini Aegean Sea, Greece -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=800&auto=format&fit=crop" alt="Santorini Aegean Sea Greece">
+            <div class="gallery-overlay">
+              <h5>Santorini & Aegean Sea</h5>
+              <p>Santorini, Greece &bull; Mediterranean Blue</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Mount Fuji Sunrise -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="mountain">
+            <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=800&auto=format&fit=crop" alt="Mount Fuji">
+            <div class="gallery-overlay">
+              <h5>Mount Fuji Sunrise</h5>
+              <p>Honshu, Japan &bull; Sacred Volcano</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Camping Glamping Victoria -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1510312305653-8ed496efae75?q=80&w=800&auto=format&fit=crop" alt="Luxury Glamping">
+            <div class="gallery-overlay">
+              <h5>Wilderness Glamping Escape</h5>
+              <p>Eco Nature Retreat &bull; Starry Nights</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. New York Times Square -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="city">
+            <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=800&auto=format&fit=crop" alt="New York City">
+            <div class="gallery-overlay">
+              <h5>New York Urban Horizon</h5>
+              <p>New York, USA &bull; The Big Apple</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Banff Canadian Rockies -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop" alt="Banff National Park">
+            <div class="gallery-overlay">
+              <h5>Glacial Lake Banff</h5>
+              <p>Alberta, Canada &bull; Rocky Mountains</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. Hawaii Maui Waves -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gallery-item" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1542259009477-d625272157b7?q=80&w=800&auto=format&fit=crop" alt="Maui Hawaii">
+            <div class="gallery-overlay">
+              <h5>Maui Coastline & Craters</h5>
+              <p>Hawaii, USA &bull; Pacific Jewel</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div id="customLightbox" class="custom-lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button id="lightboxClose" class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <img id="lightboxImg" src="" alt="Full view">
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand" href="index.html">
+            <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust" class="brand-logo">
+            <span>Wanderlust</span>
+          </a>
+          <p class="footer-desc">Your premier global travel platform offering personalized tours, adventurous expeditions, luxury island escapes, and unmatched hospitality.</p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/_captain_culprit_18?igsh=MW9lMDI4Y3VrNnJkcQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-icon-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="discover.html"><i class="bi bi-chevron-right"></i> Destinations</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right"></i> Gallery</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-title">Top Tours</h4>
+          <ul class="footer-links">
+            <li><a href="paris.html"><i class="bi bi-chevron-right"></i> Paris Highlights</a></li>
+            <li><a href="maldives.html"><i class="bi bi-chevron-right"></i> Maldives Escape</a></li>
+            <li><a href="tokyo.html"><i class="bi bi-chevron-right"></i> Tokyo Culture</a></li>
+            <li><a href="beach.html"><i class="bi bi-chevron-right"></i> Beach Holidays</a></li>
+            <li><a href="mountain.html"><i class="bi bi-chevron-right"></i> Mountain Treks</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <h4 class="footer-title">Get in Touch</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+18005550199"><i class="bi bi-telephone text-info"></i> +1 (800) 555-0199</a></li>
+            <li><a href="mailto:captainculprit2007@gmail.com"><i class="bi bi-envelope text-info"></i> captainculprit2007@gmail.com</a></li>
+            <li><span class="text-white-50"><i class="bi bi-geo-alt text-info"></i> 742 Evergreen Blvd, Suite 400, New York, NY</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Wanderlust Tourism & Travel Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

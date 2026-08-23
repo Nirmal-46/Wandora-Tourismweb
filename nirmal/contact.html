@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Wanderlust Travel Support</title>
+  <meta name="description" content="Reach out to Wanderlust travel advisors. Get assistance with destination bookings, private tour inquiries, flight questions, and 24/7 emergency support.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust Logo" class="brand-logo">
+        <span>Wanderlust</span>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-primary"></i>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="discover.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="beach.html">Beach Holidays</a></li>
+          <li class="nav-item"><a class="nav-link" href="mountain.html">Mountain Treks</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="nav-btn-book" href="booking.html"><i class="bi bi-calendar-check"></i> Book Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="city-hero" style="background-image: url('https://wallpapers.com/images/hd/travel-laptop-w865ms60aiq1jgng.jpg'); min-height: 45vh;">
+    <div class="city-hero-overlay"></div>
+    <div class="container city-hero-content text-center">
+      <span class="hero-badge"><i class="bi bi-headset"></i> 24/7 Global Help Desk</span>
+      <h1 class="hero-title">Get in Touch With Us</h1>
+      <p class="hero-subtitle">Have questions about an upcoming journey or need custom vacation planning? We're here to help.</p>
+    </div>
+  </header>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <main class="section-padding">
+    <div class="container">
+      
+      <!-- Contact Cards Row -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrap"><i class="bi bi-telephone-fill"></i></div>
+            <h4 class="feature-title">Call Us Directly</h4>
+            <p class="feature-desc mb-2">Toll-free customer support line.</p>
+            <a href="tel:+18005550199" class="fw-bold text-primary">+1 (800) 555-0199</a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-box">
+            <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+            <h5 class="fw-bold mb-1">Email Us Directly</h5>
+            <p class="text-muted small mb-2">We typically reply within 2 hours.</p>
+            <a href="mailto:captainculprit2007@gmail.com" class="fw-bold text-primary">captainculprit2007@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-box">
+            <div class="feature-icon-wrap"><i class="bi bi-geo-alt-fill"></i></div>
+            <h4 class="feature-title">Headquarters</h4>
+            <p class="feature-desc mb-2">Visit our flagship travel lounge.</p>
+            <span class="fw-semibold text-dark">742 Evergreen Blvd, Suite 400, New York, NY</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form & Office Hours Row -->
+      <div class="row g-5">
+        
+        <!-- Left: Form -->
+        <div class="col-lg-7">
+          <div class="form-card">
+            <h3 class="fw-bold mb-4 text-dark"><i class="bi bi-chat-dots text-primary me-2"></i> Send Us a Message</h3>
+            
+            <div id="contactSuccessAlert" class="alert alert-success d-none mb-4" role="alert">
+              <i class="bi bi-check-circle-fill me-2"></i> Thank you! Your message has been sent successfully. A travel consultant will reply within 24 hours.
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Your Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="contactName" placeholder="e.g. Sarah Connor" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="contactEmail" placeholder="e.g. sarah@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactPhone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="contactPhone" placeholder="+1 (555) 000-0000">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactSubject" class="form-label">Subject / Topic <span class="text-danger">*</span></label>
+                  <select class="form-select" id="contactSubject" required>
+                    <option value="" disabled selected>-- Select an Inquiry --</option>
+                    <option value="Booking Assistance">Booking Assistance</option>
+                    <option value="Custom Group Tour">Custom / Private Group Tour</option>
+                    <option value="Destination Query">Destination Inquiry</option>
+                    <option value="Cancellation / Rescheduling">Cancellation / Rescheduling</option>
+                    <option value="Other">General Feedback / Other</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a subject.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label">Your Message <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="contactMessage" rows="5" placeholder="Let us know what you'd like to ask or plan..." required></textarea>
+                  <div class="invalid-feedback">Please write a brief message.</div>
+                </div>
+
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn-primary-custom w-100 py-3 fs-5">
+                    <i class="bi bi-send-fill"></i> Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Office Hours & Map Box -->
+        <div class="col-lg-5">
+          <div class="bg-white p-4 rounded-4 shadow-sm border mb-4">
+            <h4 class="fw-bold mb-3 text-dark"><i class="bi bi-clock-history text-primary me-2"></i> Operating Hours</h4>
+            <div class="d-flex justify-content-between py-2 border-bottom text-muted">
+              <span>Monday – Friday:</span>
+              <strong class="text-dark">8:00 AM – 9:00 PM EST</strong>
+            </div>
+            <div class="d-flex justify-content-between py-2 border-bottom text-muted">
+              <span>Saturday:</span>
+              <strong class="text-dark">9:00 AM – 6:00 PM EST</strong>
+            </div>
+            <div class="d-flex justify-content-between py-2 border-bottom text-muted">
+              <span>Sunday:</span>
+              <strong class="text-dark">10:00 AM – 4:00 PM EST</strong>
+            </div>
+            <div class="d-flex justify-content-between py-2 text-muted">
+              <span>Emergency Hotline:</span>
+              <span class="badge bg-success">24/7 Available</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-4 text-white text-center" style="background: linear-gradient(135deg, #023e8a, #0077b6); box-shadow: var(--shadow-md);">
+            <h4 class="fw-bold mb-2">Ready to Start Packing?</h4>
+            <p class="text-white-50 small mb-4">Choose your favorite destination and lock in your vacation dates today.</p>
+            <a href="booking.html" class="btn btn-light fw-bold px-4 py-2" style="border-radius: var(--radius-full); color: var(--primary);">
+              <i class="bi bi-calendar-check-fill"></i> Go to Booking System
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand" href="index.html">
+            <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust" class="brand-logo">
+            <span>Wanderlust</span>
+          </a>
+          <p class="footer-desc">Your premier global travel platform offering personalized tours, adventurous expeditions, luxury island escapes, and unmatched hospitality.</p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/_captain_culprit_18?igsh=MW9lMDI4Y3VrNnJkcQ%3D%3D&utm_source=qr" target="_blank" class="social-icon-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="discover.html"><i class="bi bi-chevron-right"></i> Destinations</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right"></i> Photo Gallery</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-6">
+          <h4 class="footer-title">Destinations</h4>
+          <ul class="footer-links">
+            <li><a href="paris.html"><i class="bi bi-chevron-right"></i> Paris, France</a></li>
+            <li><a href="maldives.html"><i class="bi bi-chevron-right"></i> Maldives Islands</a></li>
+            <li><a href="tokyo.html"><i class="bi bi-chevron-right"></i> Tokyo, Japan</a></li>
+            <li><a href="beach.html"><i class="bi bi-chevron-right"></i> Tropical Beaches</a></li>
+            <li><a href="mountain.html"><i class="bi bi-chevron-right"></i> Mountain Treks</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Get in Touch</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+18005550199"><i class="bi bi-telephone text-info"></i> +1 (800) 555-0199</a></li>
+            <li><a href="mailto:captainculprit2007@gmail.com"><i class="bi bi-envelope text-info"></i> captainculprit2007@gmail.com</a></li>
+            <li><span class="text-white-50"><i class="bi bi-geo-alt text-info"></i> 742 Evergreen Blvd, Suite 400, New York, NY</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Wanderlust Tourism & Travel Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

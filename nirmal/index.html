@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust — Discover World Class Travel & Adventures</title>
+  <meta name="description" content="Explore top travel destinations, exotic beach holidays, thrilling mountain treks, and tailor-made luxury tour packages across the world.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Modern Stylesheet -->
+  <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust Logo" class="brand-logo">
+        <span>Wanderlust</span>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-primary"></i>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="discover.html">Destinations</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="beach.html">Beach Holidays</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="mountain.html">Mountain Treks</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="nav-btn-book" href="booking.html">
+              <i class="bi bi-calendar-check"></i> Book Now
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero-wrapper" style="background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1600&auto=format&fit=crop');">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="row align-items-center justify-content-center text-center">
+        <div class="col-lg-9 col-xl-8">
+          
+          <div class="hero-badge fade-up mb-3">
+            <i class="bi bi-compass-fill text-info"></i> Discover The World &bull; Tailor-Made Global Tours
+          </div>
+          
+          <h1 class="hero-title fade-up mb-3">
+            YOUR NEXT GREAT <br><span class="gradient-text">ADVENTURE AWAITS</span>
+          </h1>
+          
+          <p class="hero-subtitle fade-up mb-4 mx-auto" style="max-width: 680px;">
+            Explore handpicked destinations, tranquil tropical waters, majestic alpine summits, and historic cities with complete guided itineraries.
+          </p>
+
+          <div class="hero-buttons d-flex justify-content-center gap-3 flex-wrap fade-up">
+            <a href="discover.html" class="btn-primary-custom px-4 py-3">
+              <i class="bi bi-globe-americas"></i> Explore Destinations
+            </a>
+            <a href="booking.html" class="btn-outline-custom px-4 py-3">
+              <i class="bi bi-calendar-check"></i> Book Your Trip Now
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEPARATED STATS & TRANSPORT SECTION ================= -->
+  <section class="stats-section-wrap">
+    <div class="container">
+      
+      <div class="stats-banner fade-up">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-icon"><i class="bi bi-airplane-fill"></i></div>
+            <div class="stat-number">120+</div>
+            <div class="stat-label">Destinations Worldwide</div>
+          </div>
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-icon"><i class="bi bi-people-fill"></i></div>
+            <div class="stat-number">45K+</div>
+            <div class="stat-label">Happy Travelers</div>
+          </div>
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-icon"><i class="bi bi-star-fill"></i></div>
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Satisfaction Rate</div>
+          </div>
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-icon"><i class="bi bi-award-fill"></i></div>
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+        </div>
+
+        <!-- Travel Modes Ribbon Inside Stats Container -->
+        <div class="transport-modes-ribbon">
+          <a href="discover.html" class="transport-mode-pill"><i class="bi bi-airplane"></i> Flights & City Tours</a>
+          <a href="beach.html" class="transport-mode-pill"><i class="bi bi-water"></i> Island Cruises & Ferries</a>
+          <a href="mountain.html" class="transport-mode-pill"><i class="bi bi-bus-front"></i> Scenic Road Trips & Treks</a>
+          <a href="booking.html" class="transport-mode-pill"><i class="bi bi-balloon"></i> Private Expeditions</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 6 FEATURED DESTINATIONS ================= -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Curated Hotspots</span>
+        <h2 class="section-title">Explore 6 Iconic Destinations</h2>
+        <p class="section-desc">Handpicked wonderlands with premium stays, guided explorations, and breathtaking views.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Paris -->
+        <div class="col-12 col-md-6 col-lg-4 fade-up">
+          <div class="destination-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=800&auto=format&fit=crop" alt="Paris, France">
+              <span class="card-badge-price">From $899</span>
+              <span class="card-badge-rating"><i class="bi bi-star-fill text-warning"></i> 4.9 (1.4k)</span>
+            </div>
+            <div class="card-body-content">
+              <div class="card-location"><i class="bi bi-geo-alt-fill"></i> France, Europe</div>
+              <h3 class="card-destination-title">Paris</h3>
+              <p class="card-desc">The City of Light and Love. Discover world-class museums, iconic romantic landmarks, and charming cafes.</p>
+              <div class="card-highlights">
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Eiffel Tower</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Louvre Museum</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Seine Cruise</span>
+              </div>
+              <div class="card-actions">
+                <a href="paris.html" class="btn-explore"><i class="bi bi-eye"></i> Details</a>
+                <a href="booking.html?destination=Paris,%20France" class="btn-book"><i class="bi bi-lightning-charge-fill"></i> Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Maldives -->
+        <div class="col-12 col-md-6 col-lg-4 fade-up">
+          <div class="destination-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800&auto=format&fit=crop" alt="Maldives Tropical Island">
+              <span class="card-badge-price">From $1,299</span>
+              <span class="card-badge-rating"><i class="bi bi-star-fill text-warning"></i> 5.0 (2.1k)</span>
+            </div>
+            <div class="card-body-content">
+              <div class="card-location"><i class="bi bi-geo-alt-fill"></i> South Asia, Indian Ocean</div>
+              <h3 class="card-destination-title">Maldives</h3>
+              <p class="card-desc">Turquoise waters and pure white sands. Experience underwater dining, luxury villas, and coral diving.</p>
+              <div class="card-highlights">
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Bikini Beach</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Ithaa Undersea</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Vaadhoo Glow</span>
+              </div>
+              <div class="card-actions">
+                <a href="maldives.html" class="btn-explore"><i class="bi bi-eye"></i> Details</a>
+                <a href="booking.html?destination=Maldives" class="btn-book"><i class="bi bi-lightning-charge-fill"></i> Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Tokyo -->
+        <div class="col-12 col-md-6 col-lg-4 fade-up">
+          <div class="destination-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=800&auto=format&fit=crop" alt="Tokyo, Japan">
+              <span class="card-badge-price">From $1,099</span>
+              <span class="card-badge-rating"><i class="bi bi-star-fill text-warning"></i> 4.8 (980)</span>
+            </div>
+            <div class="card-body-content">
+              <div class="card-location"><i class="bi bi-geo-alt-fill"></i> Japan, East Asia</div>
+              <h3 class="card-destination-title">Tokyo</h3>
+              <p class="card-desc">Where ancient tradition meets ultra-modern innovation. Historic shrines, neon districts, and exquisite sushi.</p>
+              <div class="card-highlights">
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Shibuya Crossing</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Senso-ji</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Tokyo Tower</span>
+              </div>
+              <div class="card-actions">
+                <a href="tokyo.html" class="btn-explore"><i class="bi bi-eye"></i> Details</a>
+                <a href="booking.html?destination=Tokyo,%20Japan" class="btn-book"><i class="bi bi-lightning-charge-fill"></i> Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Santorini, Greece (Aegean Sea Photo) -->
+        <div class="col-12 col-md-6 col-lg-4 fade-up">
+          <div class="destination-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=800&auto=format&fit=crop" alt="Santorini Aegean Sea, Greece">
+              <span class="card-badge-price">From $950</span>
+              <span class="card-badge-rating"><i class="bi bi-star-fill text-warning"></i> 4.9 (1.8k)</span>
+            </div>
+            <div class="card-body-content">
+              <div class="card-location"><i class="bi bi-geo-alt-fill"></i> Greece, Aegean Sea</div>
+              <h3 class="card-destination-title">Santorini</h3>
+              <p class="card-desc">Whitewashed cliffside villas, dazzling Aegean Sea sunsets, volcanic black sand beaches, and Mediterranean wine tours.</p>
+              <div class="card-highlights">
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Oia Sunset</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Aegean Sea Cruise</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Red Beach</span>
+              </div>
+              <div class="card-actions">
+                <a href="beach.html" class="btn-explore"><i class="bi bi-eye"></i> Details</a>
+                <a href="booking.html?destination=Santorini,%20Greece" class="btn-book"><i class="bi bi-lightning-charge-fill"></i> Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Bali -->
+        <div class="col-12 col-md-6 col-lg-4 fade-up">
+          <div class="destination-card">
+            <div class="card-image-wrap">
+              <img src="https://wallpaperaccess.com/full/5923621.jpg" alt="Bali, Indonesia">
+              <span class="card-badge-price">From $750</span>
+              <span class="card-badge-rating"><i class="bi bi-star-fill text-warning"></i> 4.8 (3.2k)</span>
+            </div>
+            <div class="card-body-content">
+              <div class="card-location"><i class="bi bi-geo-alt-fill"></i> Indonesia, Southeast Asia</div>
+              <h3 class="card-destination-title">Bali</h3>
+              <p class="card-desc">Island of the Gods with lush cascading rice terraces, spiritual ancient temples, surfing breaks, and wellness spas.</p>
+              <div class="card-highlights">
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Ubud Terraces</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Uluwatu Temple</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Nusa Penida</span>
+              </div>
+              <div class="card-actions">
+                <a href="beach.html" class="btn-explore"><i class="bi bi-eye"></i> Details</a>
+                <a href="booking.html?destination=Bali,%20Indonesia" class="btn-book"><i class="bi bi-lightning-charge-fill"></i> Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. New York -->
+        <div class="col-12 col-md-6 col-lg-4 fade-up">
+          <div class="destination-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=800&auto=format&fit=crop" alt="New York City, USA">
+              <span class="card-badge-price">From $850</span>
+              <span class="card-badge-rating"><i class="bi bi-star-fill text-warning"></i> 4.7 (1.1k)</span>
+            </div>
+            <div class="card-body-content">
+              <div class="card-location"><i class="bi bi-geo-alt-fill"></i> United States, North America</div>
+              <h3 class="card-destination-title">New York</h3>
+              <p class="card-desc">The energetic Big Apple. Marvel at Times Square neon, Central Park serenity, Broadway theater, and world skyline vistas.</p>
+              <div class="card-highlights">
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Times Square</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Central Park</span>
+                <span class="highlight-pill"><i class="bi bi-check2"></i> Empire State</span>
+              </div>
+              <div class="card-actions">
+                <a href="discover.html" class="btn-explore"><i class="bi bi-eye"></i> Details</a>
+                <a href="booking.html?destination=New%20York,%20USA" class="btn-book"><i class="bi bi-lightning-charge-fill"></i> Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 fade-up">
+        <a href="discover.html" class="btn-primary-custom">
+          View All Destination Details <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ADVENTURE CATEGORIES ================= -->
+  <section class="section-padding bg-light">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Travel Styles</span>
+        <h2 class="section-title">Adventure Categories</h2>
+        <p class="section-desc">Pick how you want to experience the world, from sun-kissed coastlines to alpine summits.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-6 col-md-3 fade-up">
+          <a href="beach.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="https://tse3.mm.bing.net/th/id/OIP.Q2CQ_xThADEJbRc03zClDAHaE8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Beach Holiday">
+            </div>
+            <h4 class="category-title">Beach Holidays</h4>
+            <span class="category-count"><i class="bi bi-water"></i> 18 Destinations</span>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-3 fade-up">
+          <a href="mountain.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="https://media.istockphoto.com/id/500369068/photo/late-autumn-sunset-on-alpine-pastures-and-mountains-in-austria.jpg?b=1&s=612x612&w=0&k=20&c=5JYoSgkSu93AREivSR-c9zIkWIDMfI1wbOqOxl3sAKU=" alt="Mountain Treks">
+            </div>
+            <h4 class="category-title">Mountain Treks</h4>
+            <span class="category-count"><i class="bi bi-triangle-half"></i> 14 Expeditions</span>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-3 fade-up">
+          <a href="discover.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="https://th.bing.com/th/id/OIP.rGkwp45oCjJO-mxv3o7tRgHaEO?w=278&h=181&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="City Tours">
+            </div>
+            <h4 class="category-title">City Tours</h4>
+            <span class="category-count"><i class="bi bi-buildings"></i> 25 Metropolises</span>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-3 fade-up">
+          <a href="gallery.html" class="category-card">
+            <div class="category-img-wrap">
+              <img src="https://www.bhg.com.au/wp-content/uploads/sites/12/media/30572/glamping-victoria.jpg" alt="Camping & Nature">
+            </div>
+            <h4 class="category-title">Camping & Nature</h4>
+            <span class="category-count"><i class="bi bi-tree"></i> 12 Wilderness Parks</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Seamless Journey</span>
+        <h2 class="section-title">Why Travel With Wanderlust</h2>
+        <p class="section-desc">We combine unbeatable local knowledge, modern safety, and personal hospitality.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-3 fade-up">
+          <div class="feature-box">
+            <div class="feature-icon-wrap">
+              <i class="bi bi-tag-fill"></i>
+            </div>
+            <h4 class="feature-title">Best Price Guarantee</h4>
+            <p class="feature-desc">Enjoy transparent pricing with no hidden charges and special group booking perks.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 fade-up">
+          <div class="feature-box">
+            <div class="feature-icon-wrap">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <h4 class="feature-title">Safe & Insured Trips</h4>
+            <p class="feature-desc">Comprehensive travel assistance, certified local guides, and top-tier emergency coverage.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 fade-up">
+          <div class="feature-box">
+            <div class="feature-icon-wrap">
+              <i class="bi bi-headset"></i>
+            </div>
+            <h4 class="feature-title">24/7 Concierge Care</h4>
+            <p class="feature-desc">Our dedicated travel advisors are ready around the clock to support your journey.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 fade-up">
+          <div class="feature-box">
+            <div class="feature-icon-wrap">
+              <i class="bi bi-award-fill"></i>
+            </div>
+            <h4 class="feature-title">Handcrafted Packages</h4>
+            <p class="feature-desc">Every tour is tailored to deliver authentic culture, cuisine, and unforgettable views.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section-padding bg-light">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Traveler Stories</span>
+        <h2 class="section-title">What Our Adventurers Say</h2>
+        <p class="section-desc">Real experiences from travelers who explored the world with Wanderlust.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-4 fade-up">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Our trip to Paris was completely seamless. From our skip-the-line Louvre passes to the romantic evening Seine cruise, every moment was pure magic!"</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=120&auto=format&fit=crop" alt="Sophia Anderson" class="testimonial-avatar">
+              <div>
+                <h5 class="author-name">Sophia Anderson</h5>
+                <span class="author-loc"><i class="bi bi-geo-alt"></i> London, UK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 fade-up">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"The Maldives overwater villa package was a dream come true. The bioluminescent beach at night was the most breathtaking thing I've ever seen."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=120&auto=format&fit=crop" alt="Marcus Davis" class="testimonial-avatar">
+              <div>
+                <h5 class="author-name">Marcus Davis</h5>
+                <span class="author-loc"><i class="bi bi-geo-alt"></i> Sydney, Australia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 fade-up">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Tokyo was an incredible blend of Shibuya bustle and peaceful temple mornings in Asakusa. Wanderlust's itinerary made it effortless to navigate!"</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=120&auto=format&fit=crop" alt="Elena Rostova" class="testimonial-avatar">
+              <div>
+                <h5 class="author-name">Elena Rostova</h5>
+                <span class="author-loc"><i class="bi bi-geo-alt"></i> Vancouver, Canada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER CTA ================= -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="p-5 rounded-4 text-white text-center" style="background: linear-gradient(135deg, #023e8a, #0077b6, #00b4d8); box-shadow: var(--shadow-lg);">
+        <h2 class="fw-bold mb-3">Get 20% Off Your First Tour</h2>
+        <p class="text-white-50 mb-4 max-w-600 mx-auto">Subscribe to our newsletter for exclusive secret deals, flight price alerts, and seasonal itineraries.</p>
+        <form class="newsletter-form d-flex justify-content-center flex-wrap gap-2 max-w-500 mx-auto">
+          <input type="email" class="form-control" style="max-width: 340px; border-radius: var(--radius-full);" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-light fw-bold px-4 py-2" style="border-radius: var(--radius-full); color: var(--primary);">Join Now</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand" href="index.html">
+            <img src="https://static.vecteezy.com/system/resources/previews/010/846/818/original/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg" alt="Wanderlust" class="brand-logo">
+            <span>Wanderlust</span>
+          </a>
+          <p class="footer-desc">
+            Your premier global travel platform offering personalized tours, adventurous expeditions, luxury island escapes, and unmatched hospitality.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/_captain_culprit_18?igsh=MW9lMDI4Y3VrNnJkcQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="discover.html"><i class="bi bi-chevron-right"></i> Destinations</a></li>
+            <li><a href="gallery.html"><i class="bi bi-chevron-right"></i> Photo Gallery</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-6">
+          <h4 class="footer-title">Destinations</h4>
+          <ul class="footer-links">
+            <li><a href="paris.html"><i class="bi bi-chevron-right"></i> Paris, France</a></li>
+            <li><a href="maldives.html"><i class="bi bi-chevron-right"></i> Maldives Islands</a></li>
+            <li><a href="tokyo.html"><i class="bi bi-chevron-right"></i> Tokyo, Japan</a></li>
+            <li><a href="beach.html"><i class="bi bi-chevron-right"></i> Tropical Beaches</a></li>
+            <li><a href="mountain.html"><i class="bi bi-chevron-right"></i> Mountain Treks</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Get in Touch</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+18005550199"><i class="bi bi-telephone text-info"></i> +1 (800) 555-0199</a></li>
+            <li><a href="mailto:captainculprit2007@gmail.com"><i class="bi bi-envelope text-info"></i> captainculprit2007@gmail.com</a></li>
+            <li><span class="text-white-50"><i class="bi bi-geo-alt text-info"></i> 742 Evergreen Blvd, Suite 400, New York, NY</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Wanderlust Tourism & Travel Inc. All rights reserved. Designed for extraordinary journeys.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle & Main JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
